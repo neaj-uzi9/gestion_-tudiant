@@ -1,0 +1,100 @@
+{
+  "users": [
+    {
+      "id": 1765488167721,
+      "name": "Admin",
+      "email": "admin@example.com",
+      "password": "$2a$08$usQRrfL9QJV5SR6.BRYQF.i0wSG.SQH.fzG5sqsk.JRNWVwLVKR.e"
+    },
+    {
+      "id": 1765488578483,
+      "name": "userAdmin",
+      "email": "mardytairou@gmail.com",
+      "password": "$2a$08$ILYI0OVpyl1uZjgW/I.MH.iSR/lgvNQmQwYC8X2sRTz1fllFuYY6y"
+    },
+    {
+      "id": 1765549008702,
+      "name": "userAdmin",
+      "email": "jeanenassouan3@gmail.com",
+      "password": "$2a$08$UwJTw6qUxibKguCpNMkuGOAaEML6NjNH6eOdvMpkgzX7.Fq25/HuS"
+    },
+    {
+      "id": 1767784900878,
+      "name": "fc",
+      "email": "eve.klein8@gmail.com",
+      "password": "$2a$08$iEY2K34gmGN0zged.OkOxOa92VAZ54u/g75NEyid5Mebwym7IwrIy"
+    },
+    {
+      "id": 1768999843833,
+      "name": "Jean",
+      "email": "jeanenassouan6@gmail.com",
+      "password": "$2a$08$cQSdcH2vJKQx0fBzRU9b.OYQf40GwatdeTmh33WertXscYgaTfQPa"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "name": "ENASSOUAN Jean-Marie Paul",
+      "class": "6th Grade"
+    },
+    {
+      "id": 2,
+      "name": "ABE Jean",
+      "class": "7th Grade"
+    }
+  ],
+  "teachers": [
+    {
+      "id": 1,
+      "name": "ABE Claude",
+      "email": "jeanenassouan3@gmail.com",
+      "matiere": "SVT"
+    }
+  ],
+  "subjects": [
+    {
+      "id": 1765490028784,
+      "schoolSubject": "ger",
+      "effectif": "52"
+    }
+  ],
+  "classes": [
+    {
+      "id": 1,
+      "name": "6th Grade",
+      "level": "6"
+    },
+    {
+      "id": 2,
+      "name": "7th Grade",
+      "level": "7"
+    },
+    {
+      "id": 3,
+      "name": "8th Grade",
+      "level": "8"
+    },
+    {
+      "id": 4,
+      "name": "9th Grade",
+      "level": "9"
+    }
+  ],
+  "absences": [
+    {
+      "id": 1765558130368,
+      "studentId": "Jean",
+      "date": "2025-12-05",
+      "reason": "Malade"
+    }
+  ],
+  "notes": [
+    {
+      "id": 1765558173075,
+      "studentId": "1",
+      "subject": "MATHEMATIQUES",
+      "grade": 14.75
+    }
+  ],
+  "payments": []
+}
